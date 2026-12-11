@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 46" width="100%" fill="none">
   <defs>
     <linearGradient id="typBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFF7F9" />
+      <stop offset="0%" stop-color="#F6F3FF" />
       <stop offset="50%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#F7F2FF" />
+      <stop offset="100%" stop-color="#F0F5FF" />
     </linearGradient>
     <linearGradient id="typBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F5D5DE" />
-      <stop offset="50%" stop-color="#E5A2B4" />
-      <stop offset="100%" stop-color="#DFD2F5" />
+      <stop offset="0%" stop-color="#DDD2FA" />
+      <stop offset="50%" stop-color="#B5A1F7" />
+      <stop offset="100%" stop-color="#C8DAFE" />
     </linearGradient>
   </defs>
 
@@ -30,16 +30,16 @@
 
   <rect x="30" y="5" width="580" height="36" rx="18" fill="url(#typBg)" stroke="url(#typBorder)" stroke-width="1.2" />
 
-  <text x="320" y="28" text-anchor="middle" class="mono l1" font-size="15.5" font-weight="600" fill="#5C3743">
-    I'm Sahithya P A 🍒 <tspan class="cur" fill="#D95B7A">|</tspan>
+  <text x="320" y="28" text-anchor="middle" class="mono l1" font-size="15.5" font-weight="600" fill="#3D3356">
+    I'm Sahithya P A ☁️ <tspan class="cur" fill="#7C5CFA">|</tspan>
   </text>
-  <text x="320" y="28" text-anchor="middle" class="mono l2" font-size="15.5" font-weight="600" fill="#5C3743">
-    B.Tech IT student @ RMKEC 🎓 <tspan class="cur" fill="#D95B7A">|</tspan>
+  <text x="320" y="28" text-anchor="middle" class="mono l2" font-size="15.5" font-weight="600" fill="#3D3356">
+    B.Tech IT student @ RMKEC 🎓 <tspan class="cur" fill="#7C5CFA">|</tspan>
   </text>
-  <text x="320" y="28" text-anchor="middle" class="mono l3" font-size="15.5" font-weight="600" fill="#5C3743">
-    I love building cute things 💌 <tspan class="cur" fill="#D95B7A">|</tspan>
+  <text x="320" y="28" text-anchor="middle" class="mono l3" font-size="15.5" font-weight="600" fill="#3D3356">
+    I love building cute things 💌 <tspan class="cur" fill="#7C5CFA">|</tspan>
   </text>
-  <text x="320" y="28" text-anchor="middle" class="mono l4" font-size="15.5" font-weight="600" fill="#5C3743">
-    Let's build something together ✨ <tspan class="cur" fill="#D95B7A">|</tspan>
+  <text x="320" y="28" text-anchor="middle" class="mono l4" font-size="15.5" font-weight="600" fill="#3D3356">
+    Let's build something together ✨ <tspan class="cur" fill="#7C5CFA">|</tspan>
   </text>
 </svg>

@@ -2,9 +2,9 @@
   <defs>
     <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="25%" stop-color="#F2CBD6" stop-opacity="0.85" />
-      <stop offset="50%" stop-color="#DF7C98" stop-opacity="1" />
-      <stop offset="75%" stop-color="#F2CBD6" stop-opacity="0.85" />
+      <stop offset="25%" stop-color="#D7CBFA" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#9F85F7" stop-opacity="1" />
+      <stop offset="75%" stop-color="#C9D9FE" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -19,10 +19,10 @@
 
   <style><![CDATA[
     @keyframes sweep { 0% { transform: translateX(-160px); } 100% { transform: translateX(920px); } }
-    @keyframes blossomSpin { 0%, 100% { transform: rotate(-8deg) scale(0.95); } 50% { transform: rotate(10deg) scale(1.06); } }
+    @keyframes starBob { 0%, 100% { transform: translateY(0px) rotate(-6deg) scale(0.95); } 50% { transform: translateY(-1.5px) rotate(8deg) scale(1.08); } }
     @keyframes dotTwinkle { 0%, 100% { opacity: 0.35; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.15); } }
     .beam { animation: sweep 4.2s ease-in-out infinite; }
-    .blossom { animation: blossomSpin 4s ease-in-out infinite; }
+    .star-c { animation: starBob 3.6s ease-in-out infinite; }
     .twk-l { animation: dotTwinkle 2.6s ease-in-out infinite; }
     .twk-r { animation: dotTwinkle 2.6s ease-in-out infinite 1.3s; }
   ]]></style>
@@ -32,25 +32,18 @@
     <rect x="0" y="15" width="130" height="2" fill="url(#pulseBeam)" class="beam" />
   </g>
 
-  <!-- Soft Pearl Center Pill -->
-  <rect x="398" y="4" width="64" height="24" rx="12" fill="#FFFFFF" stroke="#F0D4DC" stroke-width="1.1" />
+  <!-- Cloud Cream Center Pill -->
+  <rect x="398" y="4" width="64" height="24" rx="12" fill="#FFFFFF" stroke="#E2DAF6" stroke-width="1.2" />
 
   <g transform="translate(412, 16)">
-    <circle cx="0" cy="0" r="2" fill="#E68DA4" class="twk-l" />
+    <circle cx="0" cy="0" r="2" fill="#A992FA" class="twk-l" />
   </g>
   <g transform="translate(448, 16)">
-    <circle cx="0" cy="0" r="2" fill="#E68DA4" class="twk-r" />
+    <circle cx="0" cy="0" r="2" fill="#8FB5FC" class="twk-r" />
   </g>
 
-  <!-- Delicate 5-petal Sakura Blossom -->
+  <!-- Cute Lavender Star -->
   <g transform="translate(430, 16)">
-    <g class="blossom">
-      <ellipse cx="0" cy="-4.8" rx="2.8" ry="4" fill="#FFB3C6" />
-      <ellipse cx="4.6" cy="-1.5" rx="2.8" ry="4" transform="rotate(72 4.6 -1.5)" fill="#FFC2D1" />
-      <ellipse cx="2.8" cy="3.9" rx="2.8" ry="4" transform="rotate(144 2.8 3.9)" fill="#FFB3C6" />
-      <ellipse cx="-2.8" cy="3.9" rx="2.8" ry="4" transform="rotate(216 -2.8 3.9)" fill="#FFC2D1" />
-      <ellipse cx="-4.6" cy="-1.5" rx="2.8" ry="4" transform="rotate(288 -4.6 -1.5)" fill="#FFB3C6" />
-      <circle cx="0" cy="0" r="2.2" fill="#E25A74" />
-    </g>
+    <path d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#9A7DF7" class="star-c" />
   </g>
 </svg>
