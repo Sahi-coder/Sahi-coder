@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 246" width="100%" fill="none">
   <defs>
     <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#19040A" />
-      <stop offset="100%" stop-color="#2D0A14" />
+      <stop offset="0%" stop-color="#FFF9FB" />
+      <stop offset="100%" stop-color="#FFEFF4" />
     </linearGradient>
     <linearGradient id="projBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#800020" />
-      <stop offset="50%" stop-color="#E39AA4" />
-      <stop offset="100%" stop-color="#800020" />
+      <stop offset="0%" stop-color="#E8A5B5" />
+      <stop offset="50%" stop-color="#C94A63" />
+      <stop offset="100%" stop-color="#E8A5B5" />
     </linearGradient>
     <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#F8C8D0" />
-      <stop offset="100%" stop-color="#9B2335" />
+      <stop offset="0%" stop-color="#F29CB0" />
+      <stop offset="100%" stop-color="#B8324F" />
     </linearGradient>
     <linearGradient id="barHi" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFE4B5" />
+      <stop offset="0%" stop-color="#F4B254" />
       <stop offset="100%" stop-color="#D6455D" />
     </linearGradient>
     <linearGradient id="sheenP" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFE6EB" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
     <clipPath id="clipL">
@@ -34,7 +34,6 @@
     .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     .mono { font-family: 'Fira Code', 'Cascadia Code', ui-monospace, monospace; }
 
-    /* Sorting bar animations using transform scaleY from bottom (origin 0,0 after translate) */
     @keyframes sort1 { 0%, 100% { transform: scaleY(0.55); } 50% { transform: scaleY(0.95); } }
     @keyframes sort2 { 0%, 100% { transform: scaleY(0.92); } 50% { transform: scaleY(0.42); } }
     @keyframes sort3 { 0%, 100% { transform: scaleY(0.38); } 50% { transform: scaleY(0.78); } }
@@ -56,7 +55,7 @@
       100% { transform: translateX(0px); opacity: 0; }
     }
     @keyframes ramPulse {
-      0%, 100% { stroke-opacity: 0.45; }
+      0%, 100% { stroke-opacity: 0.55; }
       50% { stroke-opacity: 1; }
     }
     @keyframes sheenSlide {
@@ -88,16 +87,14 @@
   <g clip-path="url(#clipL)">
     <polygon points="0,0 110,0 40,246 -70,246" fill="url(#sheenP)" class="sheen" />
 
-    <!-- Header Pill -->
-    <rect x="26" y="24" width="118" height="22" rx="11" fill="#4A0E1C" stroke="#C97B84" stroke-opacity="0.5" stroke-width="1" />
-    <circle cx="39" cy="35" r="3.5" fill="#FFE4B5" class="ldot" />
-    <text x="50" y="39" class="mono" font-size="10" font-weight="600" fill="#FFE4B5">IN PROGRESS</text>
+    <rect x="26" y="24" width="118" height="22" rx="11" fill="#FFE4EC" stroke="#E59FB0" stroke-width="1" />
+    <circle cx="39" cy="35" r="3.5" fill="#E09438" class="ldot" />
+    <text x="50" y="39" class="mono" font-size="10" font-weight="700" fill="#800020">IN PROGRESS</text>
 
     <!-- Animated Sorting Bars Preview -->
-    <rect x="26" y="58" width="374" height="82" rx="12" fill="#120307" stroke="#800020" stroke-width="1.2" />
-    <text x="40" y="76" class="mono" font-size="10" fill="#B38B91">sort.step() // visualizing array swaps</text>
+    <rect x="26" y="58" width="374" height="82" rx="12" fill="#FFFFFF" stroke="#E8A5B5" stroke-width="1.3" />
+    <text x="40" y="76" class="mono" font-size="10" font-weight="600" fill="#9E5264">sort.step() // visualizing array swaps</text>
 
-    <!-- Bars anchored at bottom y=130 via scaleY(-1) trick: draw downward from 0 and flip with scale(1,-1) -->
     <g transform="translate(88, 130) scale(1, -1)">
       <g transform="translate(0, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barGrad)" class="sb1" /></g>
       <g transform="translate(36, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barHi)" class="sb2" /></g>
@@ -108,13 +105,10 @@
       <g transform="translate(216, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barGrad)" class="sb7" /></g>
     </g>
 
-    <!-- Title & Description -->
-    <text x="26" y="168" class="sans" font-size="17" font-weight="800" fill="#F5E6E8">📊 DSA Visualizer</text>
-    <text x="26" y="190" class="sans" font-size="12.5" fill="#E39AA4">Watch data structures and algorithms come to life,</text>
-    <text x="26" y="207" class="sans" font-size="12.5" fill="#E39AA4">step by step.</text>
-
-    <!-- Bottom Tags -->
-    <text x="26" y="227" class="mono" font-size="10.5" font-weight="600" fill="#C97B84">Algorithms  •  Step-by-Step  •  Visual UI</text>
+    <text x="26" y="168" class="sans" font-size="17" font-weight="800" fill="#6B1028">📊 DSA Visualizer</text>
+    <text x="26" y="190" class="sans" font-size="12.5" font-weight="500" fill="#7D3346">Watch data structures and algorithms come to life,</text>
+    <text x="26" y="207" class="sans" font-size="12.5" font-weight="500" fill="#7D3346">step by step.</text>
+    <text x="26" y="227" class="mono" font-size="10.5" font-weight="700" fill="#B8324F">Algorithms  •  Step-by-Step  •  Visual UI</text>
   </g>
 
   <!-- RIGHT CARD: Mini Redis -->
@@ -122,38 +116,32 @@
   <g clip-path="url(#clipR)">
     <polygon points="434,0 544,0 474,246 364,246" fill="url(#sheenP)" class="sheen" />
 
-    <!-- Header Pill -->
-    <rect x="460" y="24" width="118" height="22" rx="11" fill="#4A0E1C" stroke="#C97B84" stroke-opacity="0.5" stroke-width="1" />
-    <circle cx="473" cy="35" r="3.5" fill="#9EE6B8" class="ldot" />
-    <text x="484" y="39" class="mono" font-size="10" font-weight="600" fill="#9EE6B8">IN PROGRESS</text>
+    <rect x="460" y="24" width="118" height="22" rx="11" fill="#FFE4EC" stroke="#E59FB0" stroke-width="1" />
+    <circle cx="473" cy="35" r="3.5" fill="#4BA87A" class="ldot" />
+    <text x="484" y="39" class="mono" font-size="10" font-weight="700" fill="#800020">IN PROGRESS</text>
 
     <!-- Animated Key-Value Store Preview -->
-    <rect x="460" y="58" width="374" height="82" rx="12" fill="#120307" stroke="#800020" stroke-width="1.2" />
-    <text x="474" y="76" class="mono" font-size="10.5" fill="#F8C8D0">&gt; SET mood "easy"  <tspan fill="#9EE6B8">+OK</tspan></text>
+    <rect x="460" y="58" width="374" height="82" rx="12" fill="#FFFFFF" stroke="#E8A5B5" stroke-width="1.3" />
+    <text x="474" y="76" class="mono" font-size="10.5" font-weight="600" fill="#800020">&gt; SET mood "easy"  <tspan fill="#2F855A">+OK</tspan></text>
 
-    <!-- Client <-> Cache Packet Animation -->
     <g transform="translate(476, 88)">
-      <rect x="0" y="0" width="76" height="36" rx="8" fill="#3B0B17" stroke="#C97B84" stroke-width="1.1" />
-      <text x="38" y="22" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#F5E6E8">CLIENT</text>
+      <rect x="0" y="0" width="76" height="36" rx="8" fill="#FFE8EF" stroke="#D65A73" stroke-width="1.2" />
+      <text x="38" y="22" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#800020">CLIENT</text>
 
-      <!-- Track -->
-      <line x1="84" y1="18" x2="220" y2="18" stroke="#800020" stroke-width="2" stroke-dasharray="4 4" />
+      <line x1="84" y1="18" x2="220" y2="18" stroke="#E59FB0" stroke-width="2" stroke-dasharray="4 4" />
       <g transform="translate(88, 18)">
-        <circle cx="0" cy="-4" r="3.8" fill="#FFE4B5" class="pkt-fwd" />
-        <circle cx="0" cy="4" r="3.8" fill="#9EE6B8" class="pkt-bck" />
+        <circle cx="0" cy="-4" r="3.8" fill="#E09438" class="pkt-fwd" />
+        <circle cx="0" cy="4" r="3.8" fill="#4BA87A" class="pkt-bck" />
       </g>
 
-      <rect x="228" y="0" width="114" height="36" rx="8" fill="#3B0B17" stroke="#F8C8D0" stroke-width="1.3" class="ram-p" />
-      <text x="285" y="16" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FFE4B5">RAM STORE</text>
-      <text x="285" y="29" text-anchor="middle" class="mono" font-size="9.5" fill="#E39AA4">O(1) lookup</text>
+      <rect x="228" y="0" width="114" height="36" rx="8" fill="#FFE8EF" stroke="#C94A63" stroke-width="1.4" class="ram-p" />
+      <text x="285" y="16" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#800020">RAM STORE</text>
+      <text x="285" y="29" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9B2335">O(1) lookup</text>
     </g>
 
-    <!-- Title & Description -->
-    <text x="460" y="168" class="sans" font-size="17" font-weight="800" fill="#F5E6E8">🗄️ Mini Redis</text>
-    <text x="460" y="190" class="sans" font-size="12.5" fill="#E39AA4">My own tiny version of Redis to understand how</text>
-    <text x="460" y="207" class="sans" font-size="12.5" fill="#E39AA4">in-memory stores work.</text>
-
-    <!-- Bottom Tags -->
-    <text x="460" y="227" class="mono" font-size="10.5" font-weight="600" fill="#C97B84">Key-Value  •  In-Memory  •  Core Systems</text>
+    <text x="460" y="168" class="sans" font-size="17" font-weight="800" fill="#6B1028">🗄️ Mini Redis</text>
+    <text x="460" y="190" class="sans" font-size="12.5" font-weight="500" fill="#7D3346">My own tiny version of Redis to understand how</text>
+    <text x="460" y="207" class="sans" font-size="12.5" font-weight="500" fill="#7D3346">in-memory stores work.</text>
+    <text x="460" y="227" class="mono" font-size="10.5" font-weight="700" fill="#B8324F">Key-Value  •  In-Memory  •  Core Systems</text>
   </g>
 </svg>
