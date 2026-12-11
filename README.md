@@ -6,7 +6,7 @@
 <br/><br/>
 
 <!-- Self-hosted Animated Typing Intro -->
-<img src="./assets/typing-intro.svg" alt="I'm Sahithya P A | B.Tech IT student @ RMKEC | I love building cute things" width="72%" />
+<img src="./assets/typing-intro.svg" alt="I'm Sahithya P A | B.Tech IT student @ RMKEC | I love building cute things" width="82%" />
 
 <br/><br/>
 
@@ -93,8 +93,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sahi-coder&show_icons=true&hide_border=false&bg_color=FFF9FB&title_color=800020&text_color=4A0E1C&icon_color=C94A63&border_color=E8A5B5&border_radius=15" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahi-coder&layout=compact&bg_color=FFF9FB&title_color=800020&text_color=4A0E1C&border_color=E8A5B5&border_radius=15" alt="Top Languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Sahi-coder&show_icons=true&hide_border=false&bg_color=FFF9FB&title_color=800020&text_color=4A0E1C&icon_color=C94A63&border_color=E8A5B5&border_radius=15" alt="GitHub Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sahi-coder&layout=compact&bg_color=FFF9FB&title_color=800020&text_color=4A0E1C&border_color=E8A5B5&border_radius=15" alt="Top Languages" />
 
 <br/><br/>
 
