@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Hero Banner & Minimalist Kawaii Mascot (Sahi-chan with cycling mood bubbles) -->
-<img src="./assets/hero-mascot.svg" alt="Sahithya P A - Animated Hero & Mascot" width="100%" />
+<!-- Animated Hero Banner & Cycling 4-Expression Kawaii Mascot -->
+<img src="./assets/hero-mascot.svg" alt="Sahithya P A - Animated Hero & Cycling Expression Mascot" width="100%" />
 
 <br/><br/>
 
@@ -24,12 +24,6 @@
 <div align="center">
 
 <img src="./assets/about-card.svg" alt="About Sahithya P A - Animated Profile Card" width="100%" />
-
-<br/>
-
-### 🎀 Meet Sahi-chan — Mascot Moods & Expressions
-
-<img src="./assets/mascot-expressions.svg" alt="Sahi-chan Mascot Expressions: Cheerful Wink, Coding Focus, Taking Life Easy, When It Breaks" width="100%" />
 
 </div>
 
