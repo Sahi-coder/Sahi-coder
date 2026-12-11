@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 172" width="100%" fill="none">
+  <defs>
+    <linearGradient id="mCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E050D" />
+      <stop offset="100%" stop-color="#320B17" />
+    </linearGradient>
+    <linearGradient id="mBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#800020" />
+      <stop offset="50%" stop-color="#E39AA4" />
+      <stop offset="100%" stop-color="#800020" />
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Fira Code', 'Cascadia Code', ui-monospace, monospace; }
+
+    @keyframes bobA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes bobB { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
+    @keyframes heartPop { 0%, 100% { transform: scale(0.9) translateY(0px); } 50% { transform: scale(1.18) translateY(-4px); } }
+    @keyframes starSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes zDrift { 0% { transform: translate(0px, 2px); opacity: 0; } 35% { opacity: 1; } 100% { transform: translate(6px, -12px); opacity: 0; } }
+    @keyframes tearFlow { 0% { transform: translateY(0px); opacity: 0.95; } 100% { transform: translateY(8px); opacity: 0.2; } }
+    @keyframes sweatHop { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(3px); } }
+    @keyframes headTilt { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+
+    .ba { animation: bobA 2.8s ease-in-out infinite; }
+    .bb { animation: bobB 3.1s ease-in-out infinite; }
+    .hp { animation: heartPop 1.8s ease-in-out infinite; }
+    .ss { animation: starSpin 5s linear infinite; }
+    .zd { animation: zDrift 2.1s ease-out infinite; }
+    .tf { animation: tearFlow 0.6s linear infinite; }
+    .sh { animation: sweatHop 1.4s ease-in-out infinite; }
+    .ht { animation: headTilt 3.4s ease-in-out infinite; }
+  ]]></style>
+
+  <!-- CARD 1: Cheerful Wink -->
+  <g transform="translate(14, 10)">
+    <rect x="0" y="0" width="196" height="152" rx="16" fill="url(#mCard)" stroke="url(#mBorder)" stroke-width="1.5" />
+    <g transform="translate(98, 66)">
+      <g class="ba">
+        <!-- Hair Back + Twin Puffs -->
+        <circle cx="0" cy="-6" r="30" fill="#2A0611" />
+        <circle cx="-30" cy="4" r="10" fill="#3B0A18" />
+        <circle cx="30" cy="4" r="10" fill="#3B0A18" />
+        <circle cx="-26" cy="-16" r="4" fill="#D6455D" />
+        <circle cx="26" cy="-16" r="4" fill="#D6455D" />
+        <!-- Shoulders -->
+        <path d="M-22 22 C-24 12, 24 12, 22 22 L24 38 L-24 38 Z" fill="#800020" />
+        <path d="M-10 17 Q0 24 10 17" stroke="#F5E6E8" stroke-width="2.5" stroke-linecap="round" />
+        <!-- Head -->
+        <circle cx="0" cy="-4" r="24" fill="#FFE4DC" />
+        <ellipse cx="-14" cy="2" rx="5" ry="2.8" fill="#FF8FA3" opacity="0.6" />
+        <ellipse cx="14" cy="2" rx="5" ry="2.8" fill="#FF8FA3" opacity="0.6" />
+        <!-- Left Eye Open, Right Wink -->
+        <ellipse cx="-10" cy="-5" rx="4.5" ry="5.5" fill="#2A0812" />
+        <circle cx="-11.5" cy="-7" r="1.8" fill="#FFFFFF" />
+        <path d="M5 -4 Q10 -10 15 -4" stroke="#2A0812" stroke-width="2.4" stroke-linecap="round" />
+        <!-- Happy Open Smile -->
+        <path d="M-6 6 Q0 14 6 6 Z" fill="#8C1D35" />
+        <path d="M-3 9 Q0 12 3 9 Z" fill="#FF9AA8" />
+        <!-- Bangs -->
+        <path d="M-24 -8 C-24 -30, 24 -30, 24 -8 C17 -17, 9 -19, 3 -8 C0 -17, -4 -17, -8 -8 C-14 -19, -19 -17, -24 -8 Z" fill="#3B0A18" />
+      </g>
+      <!-- Floating Heart -->
+      <g transform="translate(36, -24)">
+        <path d="M0 2 C-4 -3, -7 3, 0 8 C7 3, 4 -3, 0 2 Z" fill="#FF758F" class="hp" />
+      </g>
+    </g>
+    <text x="98" y="132" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F8C8D0">✨ Cheerful Wink</text>
+  </g>
+
+  <!-- CARD 2: Starry Coding Mode -->
+  <g transform="translate(226, 10)">
+    <rect x="0" y="0" width="196" height="152" rx="16" fill="url(#mCard)" stroke="url(#mBorder)" stroke-width="1.5" />
+    <g transform="translate(98, 66)">
+      <g class="bb">
+        <circle cx="0" cy="-6" r="30" fill="#2A0611" />
+        <circle cx="-30" cy="4" r="10" fill="#3B0A18" />
+        <circle cx="30" cy="4" r="10" fill="#3B0A18" />
+        <circle cx="-26" cy="-16" r="4" fill="#D6455D" />
+        <circle cx="26" cy="-16" r="4" fill="#D6455D" />
+        <path d="M-22 22 C-24 12, 24 12, 22 22 L24 38 L-24 38 Z" fill="#9B2335" />
+        <path d="M-10 17 Q0 24 10 17" stroke="#F5E6E8" stroke-width="2.5" stroke-linecap="round" />
+        <circle cx="0" cy="-4" r="24" fill="#FFE4DC" />
+        <ellipse cx="-14" cy="2" rx="5" ry="2.8" fill="#FF8FA3" opacity="0.6" />
+        <ellipse cx="14" cy="2" rx="5" ry="2.8" fill="#FF8FA3" opacity="0.6" />
+        <!-- Starry Eyes -->
+        <ellipse cx="-10" cy="-5" rx="4.8" ry="5.5" fill="#2A0812" />
+        <ellipse cx="10" cy="-5" rx="4.8" ry="5.5" fill="#2A0812" />
+        <g transform="translate(-10, -5)"><path d="M0 -4 L1 -1 L4 0 L1 1 L0 4 L-1 1 L-4 0 L-1 -1 Z" fill="#FFE4B5" class="ss" /></g>
+        <g transform="translate(10, -5)"><path d="M0 -4 L1 -1 L4 0 L1 1 L0 4 L-1 1 L-4 0 L-1 -1 Z" fill="#FFE4B5" class="ss" /></g>
+        <!-- Cat Smile -->
+        <path d="M-6 7 Q-3 10 0 7 Q3 10 6 7" stroke="#5E1428" stroke-width="1.6" stroke-linecap="round" fill="none" />
+        <path d="M-24 -8 C-24 -30, 24 -30, 24 -8 C17 -17, 9 -19, 3 -8 C0 -17, -4 -17, -8 -8 C-14 -19, -19 -17, -24 -8 Z" fill="#3B0A18" />
+      </g>
+      <text x="32" y="-22" class="mono" font-size="11" font-weight="700" fill="#FFE4B5">&lt;/&gt;</text>
+    </g>
+    <text x="98" y="132" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#FFE4B5">💻 Coding Focus</text>
+  </g>
+
+  <!-- CARD 3: Cozy Chill -->
+  <g transform="translate(438, 10)">
+    <rect x="0" y="0" width="196" height="152" rx="16" fill="url(#mCard)" stroke="url(#mBorder)" stroke-width="1.5" />
+    <g transform="translate(98, 66)">
+      <g class="ht">
+        <circle cx="0" cy="-6" r="30" fill="#2A0611" />
+        <circle cx="-30" cy="4" r="10" fill="#3B0A18" />
+        <circle cx="30" cy="4" r="10" fill="#3B0A18" />
+        <circle cx="-26" cy="-16" r="4" fill="#D6455D" />
+        <circle cx="26" cy="-16" r="4" fill="#D6455D" />
+        <path d="M-22 22 C-24 12, 24 12, 22 22 L24 38 L-24 38 Z" fill="#722F37" />
+        <path d="M-10 17 Q0 24 10 17" stroke="#F5E6E8" stroke-width="2.5" stroke-linecap="round" />
+        <circle cx="0" cy="-4" r="24" fill="#FFE4DC" />
+        <ellipse cx="-14" cy="2" rx="5" ry="2.8" fill="#FF8FA3" opacity="0.6" />
+        <ellipse cx="14" cy="2" rx="5" ry="2.8" fill="#FF8FA3" opacity="0.6" />
+        <!-- Cozy Closed Eyes -->
+        <path d="M-15 -4 Q-10 1 -5 -4" stroke="#3B0A18" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M5 -4 Q10 1 15 -4" stroke="#3B0A18" stroke-width="2.2" stroke-linecap="round" />
+        <!-- Soft Smile -->
+        <path d="M-4 7 Q0 10 4 7" stroke="#5E1428" stroke-width="1.6" stroke-linecap="round" />
+        <path d="M-24 -8 C-24 -30, 24 -30, 24 -8 C17 -17, 9 -19, 3 -8 C0 -17, -4 -17, -8 -8 C-14 -19, -19 -17, -24 -8 Z" fill="#3B0A18" />
+      </g>
+      <text x="30" y="-20" class="sans zd" font-size="12" font-weight="700" fill="#F8C8D0">z</text>
+      <text x="38" y="-30" class="sans zd" font-size="14" font-weight="700" fill="#FFE4B5">Z</text>
+    </g>
+    <text x="98" y="132" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#E39AA4">☕ Taking Life Easy</text>
+  </g>
+
+  <!-- CARD 4: Cute Cry ("Messed Up") -->
+  <g transform="translate(650, 10)">
+    <rect x="0" y="0" width="196" height="152" rx="16" fill="url(#mCard)" stroke="url(#mBorder)" stroke-width="1.5" />
+    <g transform="translate(98, 66)">
+      <g class="ba">
+        <circle cx="0" cy="-6" r="30" fill="#2A0611" />
+        <circle cx="-30" cy="4" r="10" fill="#3B0A18" />
+        <circle cx="30" cy="4" r="10" fill="#3B0A18" />
+        <circle cx="-26" cy="-16" r="4" fill="#D6455D" />
+        <circle cx="26" cy="-16" r="4" fill="#D6455D" />
+        <path d="M-22 22 C-24 12, 24 12, 22 22 L24 38 L-24 38 Z" fill="#800020" />
+        <path d="M-10 17 Q0 24 10 17" stroke="#F5E6E8" stroke-width="2.5" stroke-linecap="round" />
+        <circle cx="0" cy="-4" r="24" fill="#FFE4DC" />
+        <ellipse cx="-14" cy="2" rx="5" ry="2.8" fill="#FF8FA3" opacity="0.6" />
+        <ellipse cx="14" cy="2" rx="5" ry="2.8" fill="#FF8FA3" opacity="0.6" />
+        <!-- > < Eyes -->
+        <path d="M-15 -9 L-7 -4 L-15 1" stroke="#3B0A18" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M15 -9 L7 -4 L15 1" stroke="#3B0A18" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <!-- Waterfall Tears -->
+        <g class="tf">
+          <rect x="-13" y="-1" width="4" height="12" rx="2" fill="#9EE6FF" />
+          <rect x="9" y="-1" width="4" height="12" rx="2" fill="#9EE6FF" />
+        </g>
+        <!-- Wobbly Mouth -->
+        <path d="M-7 9 Q-3 5 0 9 Q3 13 7 9" stroke="#5E1428" stroke-width="1.6" stroke-linecap="round" fill="none" />
+        <path d="M-24 -8 C-24 -30, 24 -30, 24 -8 C17 -17, 9 -19, 3 -8 C0 -17, -4 -17, -8 -8 C-14 -19, -19 -17, -24 -8 Z" fill="#3B0A18" />
+        <!-- Sweat Drop -->
+        <path d="M22 -16 C24 -11, 26 -7, 22 -7 C18 -7, 20 -11, 22 -16 Z" fill="#9EE6FF" class="sh" />
+      </g>
+    </g>
+    <text x="98" y="132" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#9EE6FF">🥲 When It Breaks</text>
+  </g>
+</svg>
