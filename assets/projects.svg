@@ -1,32 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 246" width="100%" fill="none">
   <defs>
-    <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFF9FB" />
-      <stop offset="100%" stop-color="#FFEFF4" />
-    </linearGradient>
-    <linearGradient id="projBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8A5B5" />
-      <stop offset="50%" stop-color="#C94A63" />
-      <stop offset="100%" stop-color="#E8A5B5" />
-    </linearGradient>
+    <radialGradient id="pBlobL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFDDE8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FFDDE8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="pBlobR" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ECE3FF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#ECE3FF" stop-opacity="0" />
+    </radialGradient>
     <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#F29CB0" />
-      <stop offset="100%" stop-color="#B8324F" />
+      <stop offset="0%" stop-color="#FF9FB7" />
+      <stop offset="100%" stop-color="#DF6280" />
     </linearGradient>
     <linearGradient id="barHi" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#F4B254" />
-      <stop offset="100%" stop-color="#D6455D" />
+      <stop offset="0%" stop-color="#F8C688" />
+      <stop offset="100%" stop-color="#EB7F8A" />
     </linearGradient>
     <linearGradient id="sheenP" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.7" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
     <clipPath id="clipL">
-      <rect x="6" y="6" width="414" height="234" rx="18" />
+      <rect x="6" y="6" width="414" height="234" rx="20" />
     </clipPath>
     <clipPath id="clipR">
-      <rect x="440" y="6" width="414" height="234" rx="18" />
+      <rect x="440" y="6" width="414" height="234" rx="20" />
     </clipPath>
   </defs>
 
@@ -54,18 +53,9 @@
       85% { opacity: 1; }
       100% { transform: translateX(0px); opacity: 0; }
     }
-    @keyframes ramPulse {
-      0%, 100% { stroke-opacity: 0.55; }
-      50% { stroke-opacity: 1; }
-    }
-    @keyframes sheenSlide {
-      0% { transform: translateX(-200px); }
-      45%, 100% { transform: translateX(520px); }
-    }
-    @keyframes liveDot {
-      0%, 100% { opacity: 0.45; }
-      50% { opacity: 1; }
-    }
+    @keyframes ramPulse { 0%, 100% { stroke-opacity: 0.55; } 50% { stroke-opacity: 1; } }
+    @keyframes sheenSlide { 0% { transform: translateX(-200px); } 45%, 100% { transform: translateX(520px); } }
+    @keyframes liveDot { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
 
     .sb1 { animation: sort1 3.2s ease-in-out infinite; }
     .sb2 { animation: sort2 3.2s ease-in-out infinite; }
@@ -78,70 +68,74 @@
     .pkt-fwd { animation: packetMove 2.2s ease-in-out infinite; }
     .pkt-bck { animation: packetBack 2.2s ease-in-out infinite 1.1s; }
     .ram-p { animation: ramPulse 2.2s ease-in-out infinite; }
-    .sheen { animation: sheenSlide 7s ease-in-out infinite; }
+    .sheen { animation: sheenSlide 7.5s ease-in-out infinite; }
     .ldot { animation: liveDot 1.6s ease-in-out infinite; }
   ]]></style>
 
   <!-- LEFT CARD: DSA Visualizer -->
-  <rect x="6" y="6" width="414" height="234" rx="18" fill="url(#projBg)" stroke="url(#projBorder)" stroke-width="1.8" />
+  <rect x="8" y="10" width="410" height="234" rx="20" fill="#EAD6DC" opacity="0.35" />
+  <rect x="6" y="6" width="414" height="234" rx="20" fill="#FFFFFF" stroke="#EFE0E5" stroke-width="1.3" />
   <g clip-path="url(#clipL)">
+    <ellipse cx="340" cy="60" rx="150" ry="90" fill="url(#pBlobL)" />
     <polygon points="0,0 110,0 40,246 -70,246" fill="url(#sheenP)" class="sheen" />
 
-    <rect x="26" y="24" width="118" height="22" rx="11" fill="#FFE4EC" stroke="#E59FB0" stroke-width="1" />
-    <circle cx="39" cy="35" r="3.5" fill="#E09438" class="ldot" />
-    <text x="50" y="39" class="mono" font-size="10" font-weight="700" fill="#800020">IN PROGRESS</text>
+    <rect x="26" y="24" width="118" height="22" rx="11" fill="#FFF4F7" stroke="#F0D0DA" stroke-width="1" />
+    <circle cx="39" cy="35" r="3.5" fill="#EE9E5A" class="ldot" />
+    <text x="50" y="39" class="mono" font-size="10" font-weight="700" fill="#A65268">IN PROGRESS</text>
 
     <!-- Animated Sorting Bars Preview -->
-    <rect x="26" y="58" width="374" height="82" rx="12" fill="#FFFFFF" stroke="#E8A5B5" stroke-width="1.3" />
-    <text x="40" y="76" class="mono" font-size="10" font-weight="600" fill="#9E5264">sort.step() // visualizing array swaps</text>
+    <rect x="26" y="58" width="374" height="82" rx="14" fill="#FCF9FA" stroke="#F1E2E7" stroke-width="1.2" />
+    <text x="40" y="76" class="mono" font-size="10" font-weight="600" fill="#9E7682">sort.step() // visualizing array swaps</text>
 
     <g transform="translate(88, 130) scale(1, -1)">
-      <g transform="translate(0, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barGrad)" class="sb1" /></g>
-      <g transform="translate(36, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barHi)" class="sb2" /></g>
-      <g transform="translate(72, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barGrad)" class="sb3" /></g>
-      <g transform="translate(108, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barGrad)" class="sb4" /></g>
-      <g transform="translate(144, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barHi)" class="sb5" /></g>
-      <g transform="translate(180, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barGrad)" class="sb6" /></g>
-      <g transform="translate(216, 0)"><rect x="0" y="0" width="24" height="46" rx="4" fill="url(#barGrad)" class="sb7" /></g>
+      <g transform="translate(0, 0)"><rect x="0" y="0" width="24" height="46" rx="5" fill="url(#barGrad)" class="sb1" /></g>
+      <g transform="translate(36, 0)"><rect x="0" y="0" width="24" height="46" rx="5" fill="url(#barHi)" class="sb2" /></g>
+      <g transform="translate(72, 0)"><rect x="0" y="0" width="24" height="46" rx="5" fill="url(#barGrad)" class="sb3" /></g>
+      <g transform="translate(108, 0)"><rect x="0" y="0" width="24" height="46" rx="5" fill="url(#barGrad)" class="sb4" /></g>
+      <g transform="translate(144, 0)"><rect x="0" y="0" width="24" height="46" rx="5" fill="url(#barHi)" class="sb5" /></g>
+      <g transform="translate(180, 0)"><rect x="0" y="0" width="24" height="46" rx="5" fill="url(#barGrad)" class="sb6" /></g>
+      <g transform="translate(216, 0)"><rect x="0" y="0" width="24" height="46" rx="5" fill="url(#barGrad)" class="sb7" /></g>
     </g>
 
-    <text x="26" y="168" class="sans" font-size="17" font-weight="800" fill="#6B1028">📊 DSA Visualizer</text>
-    <text x="26" y="190" class="sans" font-size="12.5" font-weight="500" fill="#7D3346">Watch data structures and algorithms come to life,</text>
-    <text x="26" y="207" class="sans" font-size="12.5" font-weight="500" fill="#7D3346">step by step.</text>
-    <text x="26" y="227" class="mono" font-size="10.5" font-weight="700" fill="#B8324F">Algorithms  •  Step-by-Step  •  Visual UI</text>
+    <text x="26" y="168" class="sans" font-size="17" font-weight="700" fill="#4A3038">📊 DSA Visualizer</text>
+    <text x="26" y="190" class="sans" font-size="12.5" fill="#7D5A65">Watch data structures and algorithms come to life,</text>
+    <text x="26" y="207" class="sans" font-size="12.5" fill="#7D5A65">step by step.</text>
+    <text x="26" y="227" class="mono" font-size="10.5" font-weight="600" fill="#C94B6B">Algorithms  •  Step-by-Step  •  Visual UI</text>
   </g>
 
   <!-- RIGHT CARD: Mini Redis -->
-  <rect x="440" y="6" width="414" height="234" rx="18" fill="url(#projBg)" stroke="url(#projBorder)" stroke-width="1.8" />
+  <rect x="442" y="10" width="410" height="234" rx="20" fill="#EAD6DC" opacity="0.35" />
+  <rect x="440" y="6" width="414" height="234" rx="20" fill="#FFFFFF" stroke="#EFE0E5" stroke-width="1.3" />
   <g clip-path="url(#clipR)">
+    <ellipse cx="770" cy="60" rx="150" ry="90" fill="url(#pBlobR)" />
     <polygon points="434,0 544,0 474,246 364,246" fill="url(#sheenP)" class="sheen" />
 
-    <rect x="460" y="24" width="118" height="22" rx="11" fill="#FFE4EC" stroke="#E59FB0" stroke-width="1" />
-    <circle cx="473" cy="35" r="3.5" fill="#4BA87A" class="ldot" />
-    <text x="484" y="39" class="mono" font-size="10" font-weight="700" fill="#800020">IN PROGRESS</text>
+    <rect x="460" y="24" width="118" height="22" rx="11" fill="#F4FBF7" stroke="#CBE9D8" stroke-width="1" />
+    <circle cx="473" cy="35" r="3.5" fill="#63C796" class="ldot" />
+    <text x="484" y="39" class="mono" font-size="10" font-weight="700" fill="#3B825D">IN PROGRESS</text>
 
     <!-- Animated Key-Value Store Preview -->
-    <rect x="460" y="58" width="374" height="82" rx="12" fill="#FFFFFF" stroke="#E8A5B5" stroke-width="1.3" />
-    <text x="474" y="76" class="mono" font-size="10.5" font-weight="600" fill="#800020">&gt; SET mood "easy"  <tspan fill="#2F855A">+OK</tspan></text>
+    <rect x="460" y="58" width="374" height="82" rx="14" fill="#FCF9FA" stroke="#F1E2E7" stroke-width="1.2" />
+    <text x="474" y="76" class="mono" font-size="10.5" font-weight="600" fill="#6E4E58">&gt; SET mood "easy"  <tspan fill="#3B825D">+OK</tspan></text>
 
     <g transform="translate(476, 88)">
-      <rect x="0" y="0" width="76" height="36" rx="8" fill="#FFE8EF" stroke="#D65A73" stroke-width="1.2" />
-      <text x="38" y="22" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#800020">CLIENT</text>
+      <rect x="0" y="0" width="76" height="36" rx="10" fill="#FFFFFF" stroke="#E5B7C6" stroke-width="1.2" />
+      <text x="38" y="22" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#5C3743">CLIENT</text>
 
-      <line x1="84" y1="18" x2="220" y2="18" stroke="#E59FB0" stroke-width="2" stroke-dasharray="4 4" />
+      <line x1="84" y1="18" x2="220" y2="18" stroke="#E8D4DC" stroke-width="2" stroke-dasharray="4 4" />
       <g transform="translate(88, 18)">
-        <circle cx="0" cy="-4" r="3.8" fill="#E09438" class="pkt-fwd" />
-        <circle cx="0" cy="4" r="3.8" fill="#4BA87A" class="pkt-bck" />
+        <circle cx="0" cy="-4" r="3.8" fill="#F2A968" class="pkt-fwd" />
+        <circle cx="0" cy="4" r="3.8" fill="#63C796" class="pkt-bck" />
       </g>
 
-      <rect x="228" y="0" width="114" height="36" rx="8" fill="#FFE8EF" stroke="#C94A63" stroke-width="1.4" class="ram-p" />
-      <text x="285" y="16" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#800020">RAM STORE</text>
-      <text x="285" y="29" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9B2335">O(1) lookup</text>
+      <rect x="228" y="0" width="114" height="36" rx="10" fill="#FFFFFF" stroke="#C5B0E8" stroke-width="1.4" class="ram-p" />
+      <text x="285" y="16" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6D4FA6">RAM STORE</text>
+      <text x="285" y="29" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9E7682">O(1) lookup</text>
     </g>
 
-    <text x="460" y="168" class="sans" font-size="17" font-weight="800" fill="#6B1028">🗄️ Mini Redis</text>
-    <text x="460" y="190" class="sans" font-size="12.5" font-weight="500" fill="#7D3346">My own tiny version of Redis to understand how</text>
-    <text x="460" y="207" class="sans" font-size="12.5" font-weight="500" fill="#7D3346">in-memory stores work.</text>
-    <text x="460" y="227" class="mono" font-size="10.5" font-weight="700" fill="#B8324F">Key-Value  •  In-Memory  •  Core Systems</text>
+    <text x="460" y="168" class="sans" font-size="17" font-weight="700" fill="#4A3038">🗄️ Mini Redis</text>
+    <text x="460" y="190" class="sans" font-size="12.5" fill="#7D5A65">My own tiny version of Redis to understand how</text>
+    <text x="460" y="207" class="sans" font-size="12.5" fill="#7D5A65">in-memory stores work.</text>
+    <text x="460" y="227" class="mono" font-size="10.5" font-weight="600" fill="#7B56B5">Key-Value  •  In-Memory  •  Core Systems</text>
   </g>
 </svg>

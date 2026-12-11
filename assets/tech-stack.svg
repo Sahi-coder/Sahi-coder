@@ -1,33 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 274" width="100%" fill="none">
   <defs>
-    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFF9FB" />
-      <stop offset="100%" stop-color="#FFEFF4" />
-    </linearGradient>
-    <linearGradient id="tsBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8A5B5" />
-      <stop offset="50%" stop-color="#C94A63" />
-      <stop offset="100%" stop-color="#E8A5B5" />
-    </linearGradient>
-    <linearGradient id="pill1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#B8324F" />
-      <stop offset="100%" stop-color="#8B1632" />
-    </linearGradient>
-    <linearGradient id="pill2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#D65A73" />
-      <stop offset="100%" stop-color="#A82843" />
-    </linearGradient>
-    <linearGradient id="pillCs" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#FFE5EE" />
-    </linearGradient>
+    <radialGradient id="blobA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFDCE8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FFDCE8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blobB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE8D6" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#FFE8D6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blobC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EDE4FF" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#EDE4FF" stop-opacity="0" />
+    </radialGradient>
     <linearGradient id="sheenTs" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.58" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.7" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
     <clipPath id="tsClip">
-      <rect x="6" y="6" width="848" height="262" rx="18" />
+      <rect x="6" y="6" width="848" height="262" rx="20" />
     </clipPath>
   </defs>
 
@@ -40,7 +31,7 @@
     @keyframes bob3 { 0%, 100% { transform: translateY(1px); } 50% { transform: translateY(-4px); } }
     @keyframes spinStar { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes sweep { 0% { transform: translateX(-250px); } 45%, 100% { transform: translateX(1000px); } }
-    @keyframes csPulse { 0%, 100% { stroke-opacity: 0.6; } 50% { stroke-opacity: 1; } }
+    @keyframes blobDrift { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(16px, -10px); } }
 
     .b1 { animation: bob1 3.2s ease-in-out infinite; }
     .b2 { animation: bob2 3.6s ease-in-out infinite; }
@@ -49,69 +40,74 @@
     .b5 { animation: bob2 3.1s ease-in-out infinite 0.9s; }
     .b6 { animation: bob3 3.5s ease-in-out infinite 1.2s; }
     .spin { animation: spinStar 9s linear infinite; }
-    .sheen { animation: sweep 7.5s ease-in-out infinite; }
-    .cs-pill { animation: csPulse 3.5s ease-in-out infinite; }
+    .sheen { animation: sweep 8s ease-in-out infinite; }
+    .bd { animation: blobDrift 10s ease-in-out infinite; }
   ]]></style>
 
-  <rect x="6" y="6" width="848" height="262" rx="18" fill="url(#tsBg)" stroke="url(#tsBorder)" stroke-width="1.8" />
+  <rect x="8" y="10" width="844" height="262" rx="20" fill="#EAD6DC" opacity="0.35" />
+  <rect x="6" y="6" width="848" height="262" rx="20" fill="#FFFFFF" stroke="#EFE0E5" stroke-width="1.3" />
 
   <g clip-path="url(#tsClip)">
+    <g transform="translate(150, 90)"><ellipse cx="0" cy="0" rx="200" ry="120" fill="url(#blobA)" class="bd" /></g>
+    <g transform="translate(710, 90)"><ellipse cx="0" cy="0" rx="190" ry="110" fill="url(#blobB)" class="bd" /></g>
+    <g transform="translate(430, 220)"><ellipse cx="0" cy="0" rx="240" ry="100" fill="url(#blobC)" class="bd" /></g>
+
     <polygon points="0,0 140,0 50,274 -90,274" fill="url(#sheenTs)" class="sheen" />
 
     <!-- Header -->
-    <text x="32" y="40" class="sans" font-size="16" font-weight="800" fill="#6B1028">🧁 Tech Stack &amp; Tools</text>
+    <text x="32" y="40" class="sans" font-size="16" font-weight="700" fill="#4A3038">🧁 Tech Stack &amp; Tools</text>
     <g transform="translate(816, 34)">
-      <path d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2 Z" fill="#D6455D" class="spin" />
+      <path d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2 Z" fill="#E68DA4" class="spin" />
     </g>
 
     <!-- Row 1 (Start X=67, Y=58) -->
     <g transform="translate(67, 58)">
       <g transform="translate(0, 0)">
         <g class="b1">
-          <rect x="0" y="3" width="104" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="104" height="36" rx="10" fill="url(#pill1)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#FFE4EC" />
-          <text x="58" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">HTML5</text>
+          <rect x="0" y="3" width="104" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="104" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#F28A72" />
+          <text x="58" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">HTML5</text>
         </g>
       </g>
       <g transform="translate(116, 0)">
         <g class="b2">
-          <rect x="0" y="3" width="96" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="96" height="36" rx="10" fill="url(#pill2)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#FFF0C2" />
-          <text x="54" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">CSS3</text>
+          <rect x="0" y="3" width="96" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="96" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#7AB8E8" />
+          <text x="54" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">CSS3</text>
         </g>
       </g>
       <g transform="translate(224, 0)">
         <g class="b3">
-          <rect x="0" y="3" width="128" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="128" height="36" rx="10" fill="url(#pill1)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#FFF0C2" />
-          <text x="71" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">JavaScript</text>
+          <rect x="0" y="3" width="128" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="128" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#F2C96B" />
+          <text x="71" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">JavaScript</text>
         </g>
       </g>
       <g transform="translate(364, 0)">
         <g class="b4">
-          <rect x="0" y="3" width="104" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="104" height="36" rx="10" fill="url(#pill2)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#D0F2FF" />
-          <text x="58" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">React</text>
+          <rect x="0" y="3" width="104" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="104" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#6FD2E8" />
+          <text x="58" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">React</text>
         </g>
       </g>
       <g transform="translate(480, 0)">
         <g class="b5">
-          <rect x="0" y="3" width="96" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="96" height="36" rx="10" fill="url(#pill1)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#FFE4EC" />
-          <text x="54" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Java</text>
+          <rect x="0" y="3" width="96" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="96" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#EA7B95" />
+          <text x="54" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">Java</text>
         </g>
       </g>
       <g transform="translate(588, 0)">
         <g class="b6">
-          <rect x="0" y="3" width="138" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="138" height="36" rx="10" fill="url(#pill2)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#CCF5DD" />
-          <text x="76" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Spring Boot</text>
+          <rect x="0" y="3" width="138" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="138" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#7AD19D" />
+          <text x="76" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">Spring Boot</text>
         </g>
       </g>
     </g>
@@ -120,87 +116,87 @@
     <g transform="translate(137, 110)">
       <g transform="translate(0, 0)">
         <g class="b2">
-          <rect x="0" y="3" width="116" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="116" height="36" rx="10" fill="url(#pill2)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#CCF5DD" />
-          <text x="64" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Node.js</text>
+          <rect x="0" y="3" width="116" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="116" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#7AD19D" />
+          <text x="64" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">Node.js</text>
         </g>
       </g>
       <g transform="translate(130, 0)">
         <g class="b4">
-          <rect x="0" y="3" width="116" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="116" height="36" rx="10" fill="url(#pill1)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#FFFFFF" />
-          <text x="64" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Express</text>
+          <rect x="0" y="3" width="116" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="116" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#B593E6" />
+          <text x="64" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">Express</text>
         </g>
       </g>
       <g transform="translate(260, 0)">
         <g class="b1">
-          <rect x="0" y="3" width="94" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="94" height="36" rx="10" fill="url(#pill2)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#FFF0C2" />
-          <text x="53" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">SQL</text>
+          <rect x="0" y="3" width="94" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="94" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#F2B872" />
+          <text x="53" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">SQL</text>
         </g>
       </g>
       <g transform="translate(368, 0)">
         <g class="b5">
-          <rect x="0" y="3" width="92" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="92" height="36" rx="10" fill="url(#pill1)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#FFD1DC" />
-          <text x="52" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Git</text>
+          <rect x="0" y="3" width="92" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="92" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#F28A72" />
+          <text x="52" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">Git</text>
         </g>
       </g>
       <g transform="translate(474, 0)">
         <g class="b3">
-          <rect x="0" y="3" width="112" height="36" rx="10" fill="#6B1028" opacity="0.22" />
-          <rect x="0" y="0" width="112" height="36" rx="10" fill="url(#pill2)" stroke="#F4B8C6" stroke-width="1.2" />
-          <circle cx="18" cy="18" r="4" fill="#FFE4EC" />
-          <text x="62" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">GitHub</text>
+          <rect x="0" y="3" width="112" height="36" rx="12" fill="#E6D2D8" opacity="0.45" />
+          <rect x="0" y="0" width="112" height="36" rx="12" fill="#FFFFFF" stroke="#F0D8E0" stroke-width="1.2" />
+          <circle cx="18" cy="18" r="4.5" fill="#5C3743" />
+          <text x="62" y="23" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#4A3038">GitHub</text>
         </g>
       </g>
     </g>
 
     <!-- Inner Divider -->
-    <line x1="36" y1="168" x2="824" y2="168" stroke="#E8A5B5" stroke-width="1.4" stroke-dasharray="6 4" />
+    <line x1="36" y1="168" x2="824" y2="168" stroke="#F2DFE5" stroke-width="1.3" stroke-dasharray="6 4" />
 
     <!-- CS Fundamentals Header -->
-    <text x="32" y="196" class="sans" font-size="14.5" font-weight="800" fill="#9B2335">📚 CS Fundamentals</text>
+    <text x="32" y="196" class="sans" font-size="14.5" font-weight="700" fill="#8C5266">📚 CS Fundamentals</text>
 
     <!-- Row 3 CS Pills (Start X=95, Y=210) -->
     <g transform="translate(95, 210)">
       <g transform="translate(0, 0)">
         <g class="b3">
-          <rect x="0" y="3" width="92" height="34" rx="17" fill="#E8A5B5" opacity="0.4" />
-          <rect x="0" y="0" width="92" height="34" rx="17" fill="url(#pillCs)" stroke="#C94A63" stroke-width="1.4" class="cs-pill" />
-          <text x="46" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#800020">DSA</text>
+          <rect x="0" y="3" width="92" height="34" rx="17" fill="#E2D5F0" opacity="0.45" />
+          <rect x="0" y="0" width="92" height="34" rx="17" fill="#FFF7FA" stroke="#E8B8C8" stroke-width="1.2" />
+          <text x="46" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#B84463">DSA</text>
         </g>
       </g>
       <g transform="translate(104, 0)">
         <g class="b1">
-          <rect x="0" y="3" width="96" height="34" rx="17" fill="#E8A5B5" opacity="0.4" />
-          <rect x="0" y="0" width="96" height="34" rx="17" fill="url(#pillCs)" stroke="#C94A63" stroke-width="1.4" class="cs-pill" />
-          <text x="48" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#800020">OOPs</text>
+          <rect x="0" y="3" width="96" height="34" rx="17" fill="#E2D5F0" opacity="0.45" />
+          <rect x="0" y="0" width="96" height="34" rx="17" fill="#F9F6FF" stroke="#D7C7F0" stroke-width="1.2" />
+          <text x="48" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#7B56B5">OOPs</text>
         </g>
       </g>
       <g transform="translate(212, 0)">
         <g class="b4">
-          <rect x="0" y="3" width="100" height="34" rx="17" fill="#E8A5B5" opacity="0.4" />
-          <rect x="0" y="0" width="100" height="34" rx="17" fill="url(#pillCs)" stroke="#C94A63" stroke-width="1.4" class="cs-pill" />
-          <text x="50" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#800020">DBMS</text>
+          <rect x="0" y="3" width="100" height="34" rx="17" fill="#E2D5F0" opacity="0.45" />
+          <rect x="0" y="0" width="100" height="34" rx="17" fill="#FFF8F3" stroke="#F0CDB8" stroke-width="1.2" />
+          <text x="50" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#B56A3E">DBMS</text>
         </g>
       </g>
       <g transform="translate(324, 0)">
         <g class="b2">
-          <rect x="0" y="3" width="164" height="34" rx="17" fill="#E8A5B5" opacity="0.4" />
-          <rect x="0" y="0" width="164" height="34" rx="17" fill="url(#pillCs)" stroke="#C94A63" stroke-width="1.4" class="cs-pill" />
-          <text x="82" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#800020">Operating Systems</text>
+          <rect x="0" y="3" width="164" height="34" rx="17" fill="#E2D5F0" opacity="0.45" />
+          <rect x="0" y="0" width="164" height="34" rx="17" fill="#FFF7FA" stroke="#E8B8C8" stroke-width="1.2" />
+          <text x="82" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#B84463">Operating Systems</text>
         </g>
       </g>
       <g transform="translate(500, 0)">
         <g class="b5">
-          <rect x="0" y="3" width="170" height="34" rx="17" fill="#E8A5B5" opacity="0.4" />
-          <rect x="0" y="0" width="170" height="34" rx="17" fill="url(#pillCs)" stroke="#C94A63" stroke-width="1.4" class="cs-pill" />
-          <text x="85" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#800020">Computer Networks</text>
+          <rect x="0" y="3" width="170" height="34" rx="17" fill="#E2D5F0" opacity="0.45" />
+          <rect x="0" y="0" width="170" height="34" rx="17" fill="#F9F6FF" stroke="#D7C7F0" stroke-width="1.2" />
+          <text x="85" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#7B56B5">Computer Networks</text>
         </g>
       </g>
     </g>

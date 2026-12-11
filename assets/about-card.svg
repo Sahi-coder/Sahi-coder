@@ -1,21 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 226" width="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 218" width="100%" fill="none">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFF9FB" />
-      <stop offset="100%" stop-color="#FFEFF4" />
-    </linearGradient>
-    <linearGradient id="borderG" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8A5B5" />
-      <stop offset="50%" stop-color="#C94A63" />
-      <stop offset="100%" stop-color="#E8A5B5" />
-    </linearGradient>
+    <radialGradient id="blobPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD8E6" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FFD8E6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blobPeach" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE7D6" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FFE7D6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blobLilac" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ECE3FF" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#ECE3FF" stop-opacity="0" />
+    </radialGradient>
     <linearGradient id="sweepG" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.7" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
     <clipPath id="clipAbout">
-      <rect x="6" y="6" width="848" height="214" rx="18" />
+      <rect x="6" y="6" width="848" height="206" rx="20" />
     </clipPath>
   </defs>
 
@@ -23,129 +26,87 @@
     .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     .mono { font-family: 'Fira Code', 'Cascadia Code', ui-monospace, monospace; }
 
-    @keyframes sheenMove {
-      0% { transform: translateX(-250px); }
-      40%, 100% { transform: translateX(1000px); }
-    }
-    @keyframes dotPulse {
-      0%, 100% { transform: scale(1); opacity: 0.7; }
-      50% { transform: scale(1.35); opacity: 1; }
-    }
-    @keyframes rowGlow {
-      0%, 100% { opacity: 0.45; }
-      50% { opacity: 1; }
-    }
-    @keyframes miniBob {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-4px); }
-    }
-    @keyframes blinkEye {
-      0%, 46%, 54%, 100% { transform: scaleY(1); }
-      50% { transform: scaleY(0.1); }
-    }
-    @keyframes twinkle {
-      0%, 100% { transform: scale(0.7); opacity: 0.45; }
-      50% { transform: scale(1.15); opacity: 1; }
-    }
+    @keyframes blobDriftA { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(18px, -10px); } }
+    @keyframes blobDriftB { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(-16px, 12px); } }
+    @keyframes sheenMove { 0% { transform: translateX(-250px); } 40%, 100% { transform: translateX(1000px); } }
+    @keyframes dotPulse { 0%, 100% { transform: scale(1); opacity: 0.75; } 50% { transform: scale(1.35); opacity: 1; } }
+    @keyframes rowGlow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
 
-    .sheen { animation: sheenMove 8s ease-in-out infinite 1s; }
+    .ba { animation: blobDriftA 9s ease-in-out infinite; }
+    .bb { animation: blobDriftB 11s ease-in-out infinite; }
+    .sheen { animation: sheenMove 8.5s ease-in-out infinite 1s; }
     .pulse-dot { animation: dotPulse 2s ease-in-out infinite; }
     .g1 { animation: rowGlow 4s ease-in-out infinite 0s; }
     .g2 { animation: rowGlow 4s ease-in-out infinite 0.8s; }
     .g3 { animation: rowGlow 4s ease-in-out infinite 1.6s; }
     .g4 { animation: rowGlow 4s ease-in-out infinite 2.4s; }
     .g5 { animation: rowGlow 4s ease-in-out infinite 3.2s; }
-    .mini-bob { animation: miniBob 3s ease-in-out infinite; }
-    .blink { animation: blinkEye 4s ease-in-out infinite; }
-    .twk { animation: twinkle 2.6s ease-in-out infinite; }
   ]]></style>
 
-  <rect x="6" y="6" width="848" height="214" rx="18" fill="url(#cardBg)" stroke="url(#borderG)" stroke-width="1.8" />
+  <!-- Soft Shadow + Clean White Surface -->
+  <rect x="8" y="10" width="844" height="206" rx="20" fill="#EAD6DC" opacity="0.35" />
+  <rect x="6" y="6" width="848" height="206" rx="20" fill="#FFFFFF" stroke="#EFE0E5" stroke-width="1.3" />
 
   <g clip-path="url(#clipAbout)">
-    <polygon points="0,0 140,0 60,226 -80,226" fill="url(#sweepG)" class="sheen" />
+    <!-- Soft Pastel Watercolor Blobs -->
+    <g transform="translate(110, 150)"><ellipse cx="0" cy="0" rx="180" ry="110" fill="url(#blobPeach)" class="ba" /></g>
+    <g transform="translate(740, 130)"><ellipse cx="0" cy="0" rx="190" ry="120" fill="url(#blobPink)" class="bb" /></g>
+    <g transform="translate(450, 50)"><ellipse cx="0" cy="0" rx="160" ry="90" fill="url(#blobLilac)" class="ba" /></g>
 
-    <!-- Top Window Bar -->
-    <rect x="6" y="6" width="848" height="36" fill="#FFE3EB" />
-    <line x1="6" y1="42" x2="854" y2="42" stroke="#E8A5B5" stroke-width="1.2" />
-    <circle cx="26" cy="24" r="5" fill="#D6455D" />
-    <circle cx="43" cy="24" r="5" fill="#F29CB0" />
-    <circle cx="60" cy="24" r="5" fill="#FFFFFF" stroke="#E59FB0" stroke-width="0.9" />
-    <text x="82" y="28" class="mono" font-size="12" font-weight="700" fill="#800020">🍷 sahi-coder ~ about_me.md</text>
+    <polygon points="0,0 140,0 60,218 -80,218" fill="url(#sweepG)" class="sheen" />
+
+    <!-- Minimalist Window Header -->
+    <rect x="6" y="6" width="848" height="36" fill="#FCF8F9" fill-opacity="0.9" />
+    <line x1="6" y1="42" x2="854" y2="42" stroke="#F3E5E9" stroke-width="1.1" />
+    <circle cx="26" cy="24" r="5" fill="#F28FA4" />
+    <circle cx="43" cy="24" r="5" fill="#F6C892" />
+    <circle cx="60" cy="24" r="5" fill="#9EDBB9" />
+    <text x="80" y="28" class="mono" font-size="12" font-weight="600" fill="#7D5A65">sahi-coder ~ about_me.md</text>
 
     <!-- Live Status Pill -->
-    <rect x="652" y="13" width="184" height="22" rx="11" fill="#FFFFFF" stroke="#E59FB0" stroke-width="1.1" />
-    <g transform="translate(668, 24)">
-      <circle cx="0" cy="0" r="4" fill="#4BA87A" class="pulse-dot" />
+    <rect x="656" y="13" width="180" height="22" rx="11" fill="#FFFFFF" stroke="#EFE0E5" stroke-width="1" />
+    <g transform="translate(671, 24)">
+      <circle cx="0" cy="0" r="4" fill="#63C796" class="pulse-dot" />
     </g>
-    <text x="680" y="28" class="mono" font-size="10.5" font-weight="600" fill="#6B1028">caffeinated &amp; coding</text>
+    <text x="683" y="28" class="mono" font-size="10.5" font-weight="600" fill="#5C3743">caffeinated &amp; coding</text>
 
-    <!-- Animated Vertical Timeline Rail -->
-    <line x1="34" y1="62" x2="34" y2="196" stroke="#E8A5B5" stroke-width="2" stroke-dasharray="4 4" />
+    <!-- Subtle Timeline Rail -->
+    <line x1="36" y1="62" x2="36" y2="188" stroke="#F0D8E0" stroke-width="1.8" stroke-dasharray="4 4" />
 
     <!-- Bio Rows -->
-    <g transform="translate(34, 68)">
-      <circle cx="0" cy="0" r="4.5" fill="#D6455D" class="g1" />
-      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A0E1C">
-        🌹 I'm <tspan font-weight="800" fill="#800020">Sahithya P A</tspan>, a B.Tech IT student at <tspan font-weight="800" fill="#B8324F">RMK Engineering College</tspan>
+    <g transform="translate(36, 66)">
+      <circle cx="0" cy="0" r="4.5" fill="#EA7B95" class="g1" />
+      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A3038">
+        🌹 I'm <tspan font-weight="700" fill="#C94B6B">Sahithya P A</tspan>, a B.Tech IT student at <tspan font-weight="700" fill="#8C5266">RMK Engineering College</tspan>
       </text>
     </g>
 
-    <g transform="translate(34, 98)">
-      <circle cx="0" cy="0" r="4.5" fill="#E09438" class="g2" />
-      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A0E1C">
-        🔭 Currently building a <tspan font-weight="800" fill="#800020">DSA Visualizer</tspan> and a <tspan font-weight="800" fill="#800020">Mini Redis</tspan>
+    <g transform="translate(36, 95)">
+      <circle cx="0" cy="0" r="4.5" fill="#F2A968" class="g2" />
+      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A3038">
+        🔭 Currently building a <tspan font-weight="700" fill="#C94B6B">DSA Visualizer</tspan> and a <tspan font-weight="700" fill="#C94B6B">Mini Redis</tspan>
       </text>
     </g>
 
-    <g transform="translate(34, 128)">
-      <circle cx="0" cy="0" r="4.5" fill="#C94A63" class="g3" />
-      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A0E1C">
-        🌱 Into <tspan font-weight="700" fill="#9B2335">web development</tspan>, <tspan font-weight="700" fill="#9B2335">Java</tspan>, and <tspan font-weight="700" fill="#9B2335">core CS fundamentals</tspan>
+    <g transform="translate(36, 124)">
+      <circle cx="0" cy="0" r="4.5" fill="#B593E6" class="g3" />
+      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A3038">
+        🌱 Into <tspan font-weight="600" fill="#7D4E6D">web development</tspan>, <tspan font-weight="600" fill="#7D4E6D">Java</tspan>, and <tspan font-weight="600" fill="#7D4E6D">core CS fundamentals</tspan>
       </text>
     </g>
 
-    <g transform="translate(34, 158)">
-      <circle cx="0" cy="0" r="4.5" fill="#D6455D" class="g4" />
-      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A0E1C">
-        📫 Reach me at <tspan class="mono" font-size="12.5" font-weight="700" fill="#9B2335">240174.it@rmkec.ac.in</tspan>
+    <g transform="translate(36, 153)">
+      <circle cx="0" cy="0" r="4.5" fill="#EA7B95" class="g4" />
+      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A3038">
+        📫 Reach me at <tspan class="mono" font-size="12.5" font-weight="600" fill="#C94B6B">240174.it@rmkec.ac.in</tspan>
       </text>
     </g>
 
-    <g transform="translate(34, 188)">
-      <circle cx="0" cy="0" r="4.5" fill="#53A8D1" class="g5" />
-      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A0E1C">
-        ⚡ Fun fact: <tspan font-weight="700" fill="#9B2335">I take life easy... and cry about it after it gets messed up</tspan> 🥲
+    <g transform="translate(36, 182)">
+      <circle cx="0" cy="0" r="4.5" fill="#79BFE6" class="g5" />
+      <text x="18" y="4" class="sans" font-size="13.5" fill="#4A3038">
+        ⚡ Fun fact: <tspan font-weight="600" fill="#8C5266">I take life easy... and cry about it after it gets messed up</tspan> 🥲
       </text>
-    </g>
-
-    <!-- Cute Mini Chibi Badge on Right -->
-    <g transform="translate(764, 132)">
-      <circle cx="0" cy="0" r="52" fill="#FFFFFF" stroke="#E59FB0" stroke-width="1.5" />
-      <g transform="translate(-38, -38)">
-        <path d="M0 -5 L1.3 -1.3 L5 0 L1.3 1.3 L0 5 L-1.3 1.3 L-5 0 L-1.3 -1.3 Z" fill="#D6455D" class="twk" />
-      </g>
-      <g class="mini-bob">
-        <circle cx="0" cy="-4" r="28" fill="#320815" />
-        <circle cx="-26" cy="4" r="9" fill="#4A0F21" />
-        <circle cx="26" cy="4" r="9" fill="#4A0F21" />
-        <circle cx="0" cy="0" r="22" fill="#FFE4DC" />
-        <ellipse cx="-12" cy="5" rx="4.5" ry="2.5" fill="#FF8FA3" opacity="0.6" />
-        <ellipse cx="12" cy="5" rx="4.5" ry="2.5" fill="#FF8FA3" opacity="0.6" />
-        <g transform="translate(-9, -1)">
-          <ellipse cx="0" cy="0" rx="3.5" ry="4.5" fill="#2A0812" class="blink" />
-          <circle cx="-1" cy="-1.5" r="1.3" fill="#FFFFFF" />
-        </g>
-        <g transform="translate(9, -1)">
-          <ellipse cx="0" cy="0" rx="3.5" ry="4.5" fill="#2A0812" class="blink" />
-          <circle cx="-1" cy="-1.5" r="1.3" fill="#FFFFFF" />
-        </g>
-        <path d="M-4 8 Q0 12 4 8" stroke="#800020" stroke-width="1.8" stroke-linecap="round" />
-        <path d="M-22 -4 C-22 -22, 22 -22, 22 -4 C16 -12, 8 -14, 3 -4 C0 -12, -4 -12, -8 -4 C-13 -14, -18 -12, -22 -4 Z" fill="#4A0F21" />
-        <circle cx="13" cy="-14" r="3" fill="#E2435D" />
-        <circle cx="17" cy="-12" r="2.8" fill="#B82541" />
-      </g>
-      <text x="0" y="42" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#800020">RMKEC 'IT</text>
     </g>
   </g>
 </svg>
